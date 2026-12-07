@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+
+# IDE
+.vscode/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyInstaller
+build/
+dist/
+
+# SQLite databases
+*.db
+!database_template.db
+
+# SQLite temporary files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Personal development notes
+/notes MD/
